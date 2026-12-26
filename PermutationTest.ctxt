@@ -1,0 +1,6 @@
+#BlueJ class context
+comment0.target=PermutationTest
+comment0.text=\r\n\ PermutationTest\r\n\ ---------------\r\n\ Test\ program\ that\:\r\n\ -\ Prompts\ the\ user\ for\ input\r\n\ -\ Calls\ StringPermutation\ to\ generate\ permutations\r\n\ -\ Displays\ original\ string,\ all\ permutations,\ and\ recursive\ stack\ trace\r\n
+comment1.params=args
+comment1.target=void\ main(java.lang.String[])
+numComments=2
